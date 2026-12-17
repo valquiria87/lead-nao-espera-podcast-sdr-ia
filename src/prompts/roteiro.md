@@ -1,0 +1,25 @@
+Sol: Olá, eu sou a Sol, e este é o episódio de estreia do nosso podcast sobre tecnologia e vendas. Hoje a gente vai falar de um tema que está mudando a forma como as empresas encontram clientes: o SDR com inteligência artificial.
+Alex: Eu sou o Alex, e já começo com a pergunta que todo mundo faz: SDR com IA é só um robô mandando mensagem em massa?
+Sol: Não, e essa é a primeira confusão que a gente precisa desfazer. SDR é a sigla para Sales Development Representative, a pessoa responsável pela pré-venda: encontrar interessados, entender se eles têm o problema que a empresa resolve, qualificar e agendar a conversa com o vendedor. O SDR com IA faz esse trabalho inicial com a ajuda de um agente inteligente que conversa, faz perguntas e organiza as informações.
+Alex: Então ele não substitui o vendedor?
+Sol: Exatamente. Ele prepara o terreno. Pensa numa escola de inglês que faz um lançamento com uma live. Centenas de pessoas se inscrevem, entram num grupo e precisam lembrar da live, tirar dúvidas e, depois, decidir a compra. Se ninguém responde rápido, a pessoa esfria e some. O agente responde em segundos, no tom da marca, tira a dúvida frequente e chama um humano quando a conversa pede um humano.
+Alex: E onde entra a qualificação nisso?
+Sol: Na conversa. Em vez de um formulário frio, o agente pergunta o objetivo, o nível, a experiência anterior e a disponibilidade. Com isso, ele identifica quem está pronto, quem precisa de mais informação e quem não é o perfil. E o mais importante: ele registra tudo. O professor, ou o vendedor, recebe um resumo da pessoa antes da conversa, em vez de começar do zero.
+Alex: Isso me lembra um problema real: a pessoa faz uma aula experimental, o professor não sabe nada sobre ela, o material vem no nível errado e ela sai sem entender o próximo passo.
+Sol: Perfeito exemplo. A tecnologia não resolveu a aula, resolveu o contexto. A IA cuida da velocidade e da organização. O olhar humano continua sendo humano. Essa frase resume o projeto inteiro.
+Alex: E o custo? Muita gente tem medo de token, de conta surpresa.
+Sol: Token é a unidade que mede quanto texto a inteligência artificial lê e escreve. É como os minutos de uma ligação. Uma conversa completa de qualificação custa centavos. Um lançamento inteiro, com centenas de conversas, costuma ficar em dezenas a poucas centenas de reais, pagos ao provedor, com limite e acompanhamento em tempo real. O investimento principal é a implementação bem feita, não o uso.
+Alex: E além do atendimento, o que mais uma estrutura de agentes pode fazer?
+Sol: Virar inteligência do negócio. Analisar quais vídeos são mais assistidos, curtidos e comentados. Agrupar as dúvidas e objeções que aparecem nos comentários. Acompanhar quais cursos têm mais adesão, mais desistência e mais alunos que continuam. E cruzar tudo isso com as métricas de venda para decidir com números, não com achismo.
+Alex: Ou seja, não é um robô de mensagens. É uma camada de inteligência sobre a operação comercial.
+Sol: Isso. E o caminho certo é começar pequeno: um piloto focado onde dói hoje, medir presença, resposta e recuperação, e só depois expandir. Tecnologia boa não é a que faz tudo. É a que resolve o problema certo, na ordem certa.
+Alex: Mas me conta uma coisa prática: como uma empresa começa sem virar a operação de cabeça para baixo?
+Sol: Começando pelo mapa da jornada. Antes de qualquer ferramenta, a gente desenha o caminho que a pessoa faz hoje: onde ela chega, quem responde, quanto tempo demora, onde ela some. Na maioria das empresas, o gargalo não é falta de interessados. É demora na primeira resposta, falta de contexto e ausência de acompanhamento depois do primeiro contato.
+Alex: O famoso follow-up.
+Sol: Isso, o acompanhamento. Muita venda não se perde porque a pessoa disse não. Se perde porque ninguém voltou a falar com ela. Um agente bem configurado lembra do combinado, manda o lembrete na hora certa, pergunta se ficou alguma dúvida e registra a resposta. Sem insistência, sem pressão, só presença organizada.
+Alex: E como fica a confiança? A pessoa percebe que está falando com uma inteligência artificial?
+Sol: Transparência é regra. O agente se apresenta com clareza, fala no tom da marca e passa para um humano sempre que a conversa pede. Ele usa somente as informações oficiais da empresa, então não inventa preço, prazo nem promessa. E a empresa aprova as respostas antes de ir ao ar, com testes e simulações.
+Alex: Isso muda a conversa de custo para investimento, né?
+Sol: Muda. Porque a pergunta certa não é quanto custa o agente. É quanto custa cada interessado que some sem resposta, cada live com metade das cadeiras vazias, cada aluno que desiste sem ninguém perceber. Quando a empresa mede isso, a tecnologia deixa de ser gasto e vira alavanca.
+Alex: Para fechar, qual é a lição do episódio?
+Sol: SDR com IA não é sobre substituir pessoas. É sobre nenhuma oportunidade morrer no silêncio. Quem responde rápido, com contexto e com respeito, vende mais e atende melhor. Obrigada por ouvir, e até o próximo episódio.
